@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
+| [1108-defanging-an-ip-address](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/1108-defanging-an-ip-address) |
 ## Trie
 |  |
 | ------- |
