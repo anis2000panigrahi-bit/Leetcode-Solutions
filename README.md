@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0060-permutation-sequence) |
+| [0066-plus-one](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/anis2000panigrahi-bit/Leetcode-Solutions/tree/master/0326-power-of-three) |
